@@ -1,0 +1,42 @@
+BABY MONITOR LICENCE
+
+Copyright (c) 2026 Manas Mehrotra. All rights reserved.
+
+"Software" means the Baby Monitor apps for Mac, Android and iPhone, and the
+files supplied with them. By installing or using the Software, you accept these
+terms. If you do not accept them, do not use it.
+
+1. PERMISSION
+   You may install and use the Software free of charge, for personal and
+   household purposes. You may share complete, unmodified copies free of charge,
+   as long as this licence and the disclaimer go with them. You may sign the
+   iPhone app with your own Apple Account in order to install it.
+
+2. LIMITS
+   You may not sell the Software, use it commercially, distribute modified
+   copies, remove its notices, or present it as your own or as a medical or
+   safety product. These limits do not apply where the law, or the licence of a
+   third-party component, gives you a right that cannot be excluded.
+
+3. THIRD-PARTY SOFTWARE
+   The Software contains components that belong to others. Their own licences
+   apply to them. See THIRD-PARTY-NOTICES.txt.
+
+4. NOT A MEDICAL OR SAFETY DEVICE
+   The Software is a convenience. It must not be relied on to protect life or
+   health, or as the only way to monitor a child. See DISCLAIMER.md, which is
+   part of these terms.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, RELIABILITY, AVAILABILITY AND NON-INFRINGEMENT.
+
+6. LIMIT OF LIABILITY
+   TO THE FULLEST EXTENT THE LAW ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE FOR
+   ANY CLAIM, LOSS OR DAMAGE ARISING FROM THE SOFTWARE OR ITS USE OR FAILURE.
+   NOTHING IN THESE TERMS EXCLUDES LIABILITY THAT CANNOT BE EXCLUDED BY LAW.
+
+7. ENDING
+   This permission ends if you break these terms. You must then stop using the
+   Software and delete your copies.
