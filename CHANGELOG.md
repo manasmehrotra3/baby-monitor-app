@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- iPhone: the picture now appears the first time you start listening. In 1.1.0 it could stay blank until you reopened the app.
+- No changes to the Mac and Android apps beyond the version number
+
 ## 1.1.0
 
 - New sleeping bear icon across Mac, iPhone and Android
