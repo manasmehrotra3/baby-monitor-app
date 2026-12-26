@@ -1,3 +1,3 @@
-86e4dae22636109c18c2b51549ef8f4a6461261cd240b48710e2d3acf11e3dfd  mac/BabyMonitor-1.1.1-mac.zip
-bdbb086678044107a29a493d2466904c67311f2a77e6622af020ba7501662b05  android/BabyMonitor-1.1.1-android.apk
-f928eb64a0f9b6e1d10b12be7cf4b2fe36cedf05edec19ed2c7356006ce5c595  ios/BabyMonitor-1.1.1-ios-unsigned.ipa
+0b7b249692493b52d9d99943fddadde79aeefb0eab7229a825d812f6d13ffcac  mac/BabyMonitor-2.0.0-mac.zip
+a66d8d388563907dba19fdf0b731e8806fe3c7ea93ae5525a6db3468e17206e6  android/BabyMonitor-2.0.0-android.apk
+679afcfc11d91a4a3394283680587575eadf88f3699c2d503fd7bfef632cf8d1  ios/BabyMonitor-2.0.0-ios-unsigned.ipa

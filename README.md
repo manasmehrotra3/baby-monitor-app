@@ -3,7 +3,7 @@
 Turn a Mac into a baby monitor, and watch and listen from your phone over your home Wi-Fi.
 There is no account, no cloud service and no recording.
 
-**Version 1.1.1** · [What's new](CHANGELOG.md)
+**Version 2.0.0** · [What's new](CHANGELOG.md)
 
 > **Read this first.** Baby Monitor is a convenience. It is not a medical or safety device, and it
 > never replaces checking on your baby. It can fail without warning. See the [disclaimer](DISCLAIMER.md).
@@ -14,9 +14,9 @@ You need the Mac app and at least one phone app.
 
 | For | File | Needs |
 | --- | --- | --- |
-| Mac | [BabyMonitor-1.1.1-mac.zip](mac/BabyMonitor-1.1.1-mac.zip) | macOS 14 or later, with a microphone and optional camera |
-| Android | [BabyMonitor-1.1.1-android.apk](android/BabyMonitor-1.1.1-android.apk) | Android 8 or later, on a 64-bit ARM phone |
-| iPhone | [BabyMonitor-1.1.1-ios-unsigned.ipa](ios/BabyMonitor-1.1.1-ios-unsigned.ipa) | iOS 17 or later, and signing with your own Apple Account |
+| Mac | [BabyMonitor-2.0.0-mac.zip](mac/BabyMonitor-2.0.0-mac.zip) | macOS 14 or later, with a microphone and optional camera |
+| Android | [BabyMonitor-2.0.0-android.apk](android/BabyMonitor-2.0.0-android.apk) | Android 8 or later, on a 64-bit ARM phone |
+| iPhone | [BabyMonitor-2.0.0-ios-unsigned.ipa](ios/BabyMonitor-2.0.0-ios-unsigned.ipa) | iOS 17 or later, and signing with your own Apple Account |
 
 ## Install
 
@@ -52,12 +52,14 @@ Keep codes private. Anyone with a copy on your network can use that access. Choo
 
 **Upgrading from 1.0** keeps your old shared code active. Use **Add phone** to make individual codes. On each phone choose **Settings → Forget this Mac** before scanning its own code. Revoke **Existing phones (shared)** after moving everyone. There are five access slots, including the shared group.
 
-### New controls
+### Controls and night features
 
-- Use the phone’s video icon to listen without video. When a picture is available, tap the picture-in-picture icon to watch over other apps on supported devices.
-- In a quiet room tap **Auto-calibrate** to set the noise threshold after ten seconds. You can still adjust it manually.
-- Enable **Detect possible cries** before starting on the Mac to receive separate possible-cry alerts. Detection runs locally and can be mistaken. Each phone also warns when the Mac is on battery.
-- Enable **Allow talkback** on the Mac to speak back. Start listening and choose **Enable talkback** on the phone. Grant microphone access, hold **Hold to talk** and release to stop. Each press lasts up to 15 seconds. Test the Mac speaker volume and watch for feedback. Talkback may be heard by other listeners.
+- Tap **Night** in the bottom dock (or **Audio Only** on the video card) to switch into OLED Bedside Mode with a dimmed clock, breathing sound halo, and **Hold to Peek Video**. When video is available, tap the picture-in-picture button to watch over other apps on supported devices.
+- Tap the live **Nursery Sound** card to adjust noise alert sensitivity, choose presets, or run the 10-second **Auto-Calibrate** room noise measurement.
+- Enable **Detect Possible Cries** before starting on the Mac to receive separate possible-cry alerts. Detection runs locally and can be mistaken. Each phone also warns when the Mac is on battery.
+- Enable **Allow Talkback** on the Mac to speak back. Hold **Hold to Talk** in the bottom dock (or in landscape fullscreen) and release to stop. Each press lasts up to 15 seconds. Test the Mac speaker volume and watch for feedback.
+- On the Mac, enable **Auto-Darken Screen** to dim the display automatically 30 seconds after starting, or press **Command+D** (or use the Menu Bar icon) to darken immediately.
+- Stopping the monitor on the phone requires holding the **Hold** power button for one second, and silencing a connection loss alarm uses **Slide to Silence** to prevent accidental taps at night.
 
 ### At night
 

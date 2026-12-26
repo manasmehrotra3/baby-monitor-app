@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.0
+
+- Complete visual and UX redesign across Mac, iPhone, and Android built around a calm twilight palette
+- Mac: new two-column Nursery Command window with local camera framing preview and optional crib alignment grid before broadcasting
+- Mac: live Nursery Readiness status pills (AC power, local Wi-Fi, lid guidance), 24-segment studio sound meter, per-phone live connection cards (video vs audio), and a two-pane Manage Phones and QR access sheet
+- Mac: native Menu Bar companion popover for live monitoring, optional 30-second Auto-Darken screen timer, and a gentle dimming blackout transition veil (Command+D)
+- iPhone and Android: streamlined 3 AM one-handed monitor layout with breathing live heartbeat header, floating rounded cinema video canvas, calm acoustic ribbon card, and a safe bottom thumb dock (Bedside Night mode, Hold to Talk, and Hold-to-Stop protection)
+- iPhone and Android: new OLED Bedside Audio-Only mode with low-luminance clock, breathing sound halo, and Hold-to-Peek live video
+- iPhone and Android: dedicated Sound and Calibration bottom sheet with sensitivity presets, visual 10-second Auto-Calibrate progress, and Safety Alarm preview
+- iPhone and Android: enhanced landscape fullscreen with live mini audio meter, 2x zoom toggle, and thumb-edge Hold to Talk; QR scanner flashlight toggle; and Slide-to-Silence connection loss alarm
+
 ## 1.1.1
 
 - iPhone: the picture now appears the first time you start listening. In 1.1.0 it could stay blank until you reopened the app.
