@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1
+
+- iPhone and Android: tapping the full-screen video hides or shows its controls instead of closing it. Use the exit button, or Back on Android, to close it.
+- iPhone and Android: the screen no longer dims or locks by itself during full-screen video
+- No changes to the Mac app beyond the version number
+
 ## 2.0.0
 
 - Complete visual and UX redesign across Mac, iPhone, and Android built around a calm twilight palette

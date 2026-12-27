@@ -3,7 +3,7 @@
 Turn a Mac into a baby monitor, and watch and listen from your phone over your home Wi-Fi.
 There is no account, no cloud service and no recording.
 
-**Version 2.0.0** · [What's new](CHANGELOG.md)
+**Version 2.0.1** · [What's new](CHANGELOG.md)
 
 > **Read this first.** Baby Monitor is a convenience. It is not a medical or safety device, and it
 > never replaces checking on your baby. It can fail without warning. See the [disclaimer](DISCLAIMER.md).
@@ -14,9 +14,9 @@ You need the Mac app and at least one phone app.
 
 | For | File | Needs |
 | --- | --- | --- |
-| Mac | [BabyMonitor-2.0.0-mac.zip](mac/BabyMonitor-2.0.0-mac.zip) | macOS 14 or later, with a microphone and optional camera |
-| Android | [BabyMonitor-2.0.0-android.apk](android/BabyMonitor-2.0.0-android.apk) | Android 8 or later, on a 64-bit ARM phone |
-| iPhone | [BabyMonitor-2.0.0-ios-unsigned.ipa](ios/BabyMonitor-2.0.0-ios-unsigned.ipa) | iOS 17 or later, and signing with your own Apple Account |
+| Mac | [BabyMonitor-2.0.1-mac.zip](mac/BabyMonitor-2.0.1-mac.zip) | macOS 14 or later, with a microphone and optional camera |
+| Android | [BabyMonitor-2.0.1-android.apk](android/BabyMonitor-2.0.1-android.apk) | Android 8 or later, on a 64-bit ARM phone |
+| iPhone | [BabyMonitor-2.0.1-ios-unsigned.ipa](ios/BabyMonitor-2.0.1-ios-unsigned.ipa) | iOS 17 or later, and signing with your own Apple Account |
 
 ## Install
 
