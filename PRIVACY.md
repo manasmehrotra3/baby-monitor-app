@@ -8,7 +8,9 @@ Baby Monitor has no accounts, servers, advertising or analytics. Its developer r
 | Pairing keys | The Mac keeps a label and credential for each access entry in a user-only file. Each phone keeps its pairing in secure storage. Earlier phones may share a key |
 | Talkback | With your permission, the phone microphone sends encrypted live voice to the Mac during a held press. Other listeners can hear speech picked up by the Mac microphone |
 | Cry detection | When enabled, Apple Sound Analysis runs on the Mac. Phones receive a possible-cry flag. Audio is discarded after processing |
-| Alerts | Local notifications may reveal battery status, monitoring interruptions and possible noise or crying on a lock screen |
+| Movement detection | When enabled, the Mac compares tiny brightness grids of the camera picture in memory. Phones receive a movement flag. Each grid is discarded after the next comparison |
+| Battery | The Mac sends its charge level to paired phones |
+| Alerts | Local notifications may reveal battery status, monitoring interruptions and possible noise, crying or movement on a lock screen |
 | Settings | Broadcast preferences are kept on the Mac. The phone stores listening preferences and calibrated thresholds. Android also keeps the current threshold locally for service recovery |
 | Phone camera | Used only to scan the pairing code. Pictures are not kept |
 

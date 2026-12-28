@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0
+
+- iPhone and Android: cry and noise alerts now chime every 8 seconds until you respond, with a sound different from the lost-sound alarm. Tap **I’m checking** in the app or on the notification. New cry and noise alerts then stay quiet for 2 minutes. You can turn repeating off
+- iPhone: the chime plays through Focus and the silent switch, at the media volume
+- iPhone and Android: see the Mac's battery percentage, with extra warnings at 20% and 10%
+- Mac: optional **Detect Movement** uses the camera to notify phones when something moves. Each phone can turn these alerts off
+
 ## 2.0.1
 
 - iPhone and Android: tapping the full-screen video hides or shows its controls instead of closing it. Use the exit button, or Back on Android, to close it.

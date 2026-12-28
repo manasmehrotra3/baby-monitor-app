@@ -2,7 +2,9 @@
 
 **Baby Monitor is not a medical device, a safety device or a life-saving device.**
 
-- It does not detect or measure breathing, heartbeat, oxygen, temperature, movement, position or illness.
+- It does not detect or measure breathing, heartbeat, oxygen, temperature, position or illness.
+- Movement alerts only notice changes in the camera picture. They can miss movement, and pets, curtains or shadows can
+  trigger them. No alert does not mean that a baby is safe, still or breathing.
 - Possible-cry and noise alerts may miss sounds or trigger incorrectly. A moving picture or playback indicator cannot confirm what you can hear. Test the volume, output route and loss alarm.
 - It cannot prevent injury, illness, suffocation or sudden infant death syndrome (SIDS).
 - It never replaces adult supervision, regular checks, or advice from a doctor. Follow your health

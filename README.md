@@ -3,7 +3,7 @@
 Turn a Mac into a baby monitor, and watch and listen from your phone over your home Wi-Fi.
 There is no account, no cloud service and no recording.
 
-**Version 2.0.1** · [What's new](CHANGELOG.md)
+**Version 2.1.0** · [What's new](CHANGELOG.md)
 
 > **Read this first.** Baby Monitor is a convenience. It is not a medical or safety device, and it
 > never replaces checking on your baby. It can fail without warning. See the [disclaimer](DISCLAIMER.md).
@@ -14,9 +14,9 @@ You need the Mac app and at least one phone app.
 
 | For | File | Needs |
 | --- | --- | --- |
-| Mac | [BabyMonitor-2.0.1-mac.zip](mac/BabyMonitor-2.0.1-mac.zip) | macOS 14 or later, with a microphone and optional camera |
-| Android | [BabyMonitor-2.0.1-android.apk](android/BabyMonitor-2.0.1-android.apk) | Android 8 or later, on a 64-bit ARM phone |
-| iPhone | [BabyMonitor-2.0.1-ios-unsigned.ipa](ios/BabyMonitor-2.0.1-ios-unsigned.ipa) | iOS 17 or later, and signing with your own Apple Account |
+| Mac | [BabyMonitor-2.1.0-mac.zip](mac/BabyMonitor-2.1.0-mac.zip) | macOS 14 or later, with a microphone and optional camera |
+| Android | [BabyMonitor-2.1.0-android.apk](android/BabyMonitor-2.1.0-android.apk) | Android 8 or later, on a 64-bit ARM phone |
+| iPhone | [BabyMonitor-2.1.0-ios-unsigned.ipa](ios/BabyMonitor-2.1.0-ios-unsigned.ipa) | iOS 17 or later, and signing with your own Apple Account |
 
 ## Install
 
@@ -57,6 +57,9 @@ Keep codes private. Anyone with a copy on your network can use that access. Choo
 - Tap **Night** in the bottom dock (or **Audio Only** on the video card) to switch into OLED Bedside Mode with a dimmed clock, breathing sound halo, and **Hold to Peek Video**. When video is available, tap the picture-in-picture button to watch over other apps on supported devices.
 - Tap the live **Nursery Sound** card to adjust noise alert sensitivity, choose presets, or run the 10-second **Auto-Calibrate** room noise measurement.
 - Enable **Detect Possible Cries** before starting on the Mac to receive separate possible-cry alerts. Detection runs locally and can be mistaken. Each phone also warns when the Mac is on battery.
+- Cry and noise alerts chime every 8 seconds until you tap **I’m checking** in the app or on the notification (on iPhone, touch and hold the notification to see it). They then stay quiet for 2 minutes. The lost-sound alarm always works. To get single notifications instead, turn off **Repeat until I respond** under Sound & Alerts.
+- Enable **Detect Movement** before starting on the Mac to be notified when something moves in the picture, from one minute after starting and at most every two minutes. Leave some light on, and point the camera at the cot. Pets, curtains and shadows can trigger it.
+- The Mac's battery percentage shows at the top of the phone screen. Phones warn when it goes onto battery, and again at 20% and 10%.
 - Enable **Allow Talkback** on the Mac to speak back. Hold **Hold to Talk** in the bottom dock (or in landscape fullscreen) and release to stop. Each press lasts up to 15 seconds. Test the Mac speaker volume and watch for feedback.
 - On the Mac, enable **Auto-Darken Screen** to dim the display automatically 30 seconds after starting, or press **Command+D** (or use the Menu Bar icon) to darken immediately.
 - Stopping the monitor on the phone requires holding the **Hold** power button for one second, and silencing a connection loss alarm uses **Slide to Silence** to prevent accidental taps at night.
@@ -76,6 +79,7 @@ Keep codes private. Anyone with a copy on your network can use that access. Choo
   Security > Microphone**.
 - **No alarm:** allow notifications for Baby Monitor. Turn up the alarm volume on Android, or the media
   volume on iPhone.
+- **Alerts are too quiet:** the chime uses the alarm volume on Android and the media volume on iPhone.
 - **iPhone:** the alarm cannot sound during a phone call. It starts when the call ends.
 
 ## Check your download
